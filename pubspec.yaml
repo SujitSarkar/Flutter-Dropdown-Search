@@ -1,18 +1,38 @@
 name: flutter_dropdown_search
-description: A Flutter package that an item can be searched from dropdown item lists.
-version: 0.0.4
+description: >-
+  Searchable dropdown text field for Flutter: filter strings or any objects, load results async, keyboard navigation, light and dark themes.
+version: 1.0.0
 homepage: https://github.com/SujitSarkar/Flutter-Dropdown-Search
+repository: https://github.com/SujitSarkar/Flutter-Dropdown-Search
+issue_tracker: https://github.com/SujitSarkar/Flutter-Dropdown-Search/issues
+
+topics:
+  - dropdown
+  - search
+  - autocomplete
+  - textfield
+  - widget
+
+screenshots:
+  - description: The dropdown list open, in light mode.
+    path: ex_img/sc_1.png
+  - description: Filtering the list with the keyboard, in dark mode.
+    path: ex_img/sc_2.png
+  - description: Your own objects with a custom item builder and the picked item.
+    path: ex_img/sc_3.png
+  - description: Your own objects, in dark mode.
+    path: ex_img/sc_4.png
 
 environment:
-  sdk: ">=2.19.2 <3.0.0"
-  flutter: ">=1.17.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.12.0
 
 dev_dependencies:
+  flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
-
-flutter:
